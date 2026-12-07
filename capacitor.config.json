@@ -1,0 +1,9 @@
+﻿{
+  "appId": "com.maheshgkraj.templetilematch",
+  "appName": "Temple Tile Match",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#14100c"
+  }
+}
